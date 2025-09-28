@@ -384,8 +384,30 @@ Login Tapi Username & Password salah
 <img width="1920" height="1080" alt="MENU UTAMA MAHASISWA CTRL Z" src="https://github.com/user-attachments/assets/7a342b93-b14d-4725-aed3-10e876dcbe8c" />				
 5.3 Menu Utama Tidak Valid "CTRL Z"	
 
-									CONDITIONAL SENTENCE
-   
+													CONDITIONAL SENTENCE DALAM PROGRAM
+  <img width="1332" height="591" alt="CONDITIONAL SENTENCE" src="https://github.com/user-attachments/assets/8a8a89c4-86f6-41ff-8c3e-8d0513e4ccd6" />	
+  
+  													LIST DALAM PROGRAM
+<img width="1814" height="194" alt="LIST" src="https://github.com/user-attachments/assets/a3f92996-04ea-494b-ba5a-790d49b09cb6" />		
+
+													TUPLE DALAM PROGRAM
+<img width="1916" height="463" alt="TUPLE" src="https://github.com/user-attachments/assets/b4248a60-18e4-4ebe-b468-419addd61655" />	
+
+													TRY & EXCEPT DALAM PROGRAM
+<img width="1919" height="758" alt="TRY   EXCEPT" src="https://github.com/user-attachments/assets/65097eed-9a2a-435a-a693-30092f9cd706" />	
+
+													FOR & RETURN DALAM PROGRAM
+<img width="1842" height="149" alt="FOR   RETURN" src="https://github.com/user-attachments/assets/979a5a73-1d3f-4d44-b4a5-ac5fd1c901f2" />
+
+													WHILE TRUE DALAM PROGRAM
+<img width="1920" height="1080" alt="WHILE TRUE" src="https://github.com/user-attachments/assets/ca37d067-a2e2-4849-95da-ab6f2f53018e" />	
+
+
+
+
+
+
+ 
 
 
 
